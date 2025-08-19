@@ -13,5 +13,6 @@ request.setCharacterEncoding("UTF-8"); %>
   <body>
     <h1>메인 페이지입니다!!~~~~~~~~~~~~</h1>
     <h1>안녕하세요~~~</h1>
+    <h1>안녕하세요~~~</h1>
   </body>
 </html>
